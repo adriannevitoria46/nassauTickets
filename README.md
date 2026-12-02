@@ -7,6 +7,7 @@ Sistema de controle de atendimento (emissão, fila, chamada e atendimento de sen
 | Nome | Matrícula | Papel |
 |------|-----------|-------|
 | Adrianne Vitória Araújo de Lima | 01888546 | Scrum Master |
+| Davi Pinheiro de Carvalho Pereira | 01890677 | Testador |
 | Dimitrys Belarmino de Souza | 01357199 | Desenvolvedor |
 | Carlos Eduardo de Vasconcelos Luis | 01904246 | Testador |
 | Maria Eduarda Oliveira de Souza | 01889250 | Documentador |
